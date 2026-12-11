@@ -21,7 +21,7 @@ _Position: graduate student_
       https://orcid.org/0009-0000-0242-8332
     </a>
 
-[![FlowerCA77's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=FlowerCA77&theme=react)](https://github.com/FlowerCA77/github-readme-activity-graph)
+[![FlowerCA77's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=FlowerCA77&theme=react)](https://github.com/FlowerCA77/github-readme-activity-graph)
 
 ### 1. Learning & Skills
 
